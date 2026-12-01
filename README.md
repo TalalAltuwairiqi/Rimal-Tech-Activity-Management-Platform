@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
 </p>
 
+<p align="center">
+  <a href="https://rimaltech-x.com"><img src="https://img.shields.io/badge/Visit%20the%20Website-rimaltech--x.com-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the website: rimaltech-x.com" /></a>
+</p>
+
 > **About this repository:** the source code of Rimal Tech is private. This repository is a showcase only: it explains what the project is, what it does, and the tools and technologies used to build it, with screenshots of the website.
 
 ---
@@ -26,6 +30,8 @@
 I designed and built the platform that runs it, end to end: a **public website** where visitors discover activities, register and receive their tickets, and a **team dashboard** where the Rimal Tech team manages activities, registrations and check-in on the day of the event.
 
 The website is **Arabic first (right-to-left)**, with a full **English (left-to-right)** version.
+
+**Live website:** [rimaltech-x.com](https://rimaltech-x.com)
 
 ---
 
@@ -68,8 +74,7 @@ The website is **Arabic first (right-to-left)**, with a full **English (left-to-
 | **Images** | SkiaSharp (WebP), Azure Blob Storage |
 | **Hosting** | Microsoft Azure App Service |
 | **API Documentation** | OpenAPI, Scalar |
-| **Testing** | xUnit (unit and integration tests against a real SQL Server), Playwright (end-to-end), Node test runner |
-| **Code Quality** | ESLint, typescript-eslint, GitHub Actions CI, Dependabot |
+| **Code Quality** | ESLint, typescript-eslint, GitHub Actions, Dependabot |
 | **Tools** | Visual Studio, VS Code, Git, GitHub |
 
 ---
@@ -89,21 +94,62 @@ The website is **Arabic first (right-to-left)**, with a full **English (left-to-
 - Separate sign-in for visitors and staff, with role-based permissions checked by the API on every request
 - Two-factor authentication for administrators
 - Rate limiting, security headers and a strict Content Security Policy
-- Every endpoint is covered by an automated authorization test for every role
-- Tests for capacity under simultaneous registrations, sign-in flows and failure cases
-- Every push is built and tested automatically on GitHub Actions
 - No secrets are ever stored in the repository
 
 ---
 
 ## Screenshots
 
-### Home Page
+A short tour of the live website at [rimaltech-x.com](https://rimaltech-x.com).
+
+### 1. Home Page: Who We Are
+The first page a visitor sees. It introduces Rimal Tech and its message, *"We activate ideas and create impact"*, explains the journey **from idea to impact** (ideas, initiatives, impact), what the team focuses on, and its vision, mission and values. The side menu leads to every part of the site, with Google sign-in and the language switch always one click away.
+
 <p align="center">
-  <img src="screenshots/home.png" width="100%" alt="Rimal Tech home page" />
+  <img src="screenshots/home-full.png" width="100%" alt="Rimal Tech home page, full view" />
 </p>
 
-<p align="center"><em>More screenshots coming soon.</em></p>
+### 2. Full English Version
+Every page is available in English. One click switches the whole site, and the layout flips from right-to-left to left-to-right, so it feels natural in both languages.
+
+<p align="center">
+  <img src="screenshots/home-english.png" width="100%" alt="Rimal Tech home page in English" />
+</p>
+
+### 3. Rimal Evenings (أمسيات رمال)
+Each kind of activity has its own page: events, training camps and Rimal Evenings, where the community meets people with experience in technology and entrepreneurship. Upcoming activities appear at the top, and past ones are kept in an archive so visitors can see what the community has done.
+
+<p align="center">
+  <img src="screenshots/evenings.png" width="100%" alt="Rimal Evenings page with the archive of past evenings" />
+</p>
+
+### 4. Activity Details
+Every activity has its own page with a cover image, a description, the speaker, and a summary card with the price, date, time, place and type of attendance (in person or online). From here a visitor registers in a few steps and can copy the link to share it. Paid activities are paid online while registering.
+
+<p align="center">
+  <img src="screenshots/activity-details.png" width="100%" alt="Activity details page" />
+</p>
+
+### 5. My Tickets
+After registering, the visitor receives a **QR code ticket** by email. Signed-in visitors see all their tickets in one place on any device. Anyone else can find their tickets with their email address, and the links are sent to that address, so tickets stay private. At the door, the team scans the QR code from the dashboard to check the visitor in.
+
+<p align="center">
+  <img src="screenshots/tickets.png" width="100%" alt="My Tickets page" />
+</p>
+
+### 6. Contact Us
+A simple form for general questions, partnership requests and technical support. Messages go straight to the Rimal Tech team.
+
+<p align="center">
+  <img src="screenshots/contact.png" width="100%" alt="Contact Us page" />
+</p>
+
+### 7. On the Phone
+The whole website is designed for phones too, with a compact top bar and menu, so visitors can browse, register and show their tickets right from their phone.
+
+<p align="center">
+  <img src="screenshots/mobile.png" width="320" alt="Rimal Tech website on a phone" />
+</p>
 
 ---
 
