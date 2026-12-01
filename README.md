@@ -1,6 +1,6 @@
 <h1 align="center">Rimal Tech Activity Management Platform</h1>
 
-<h3 align="center">رمال تك | Website, Ticketing &amp; Team Dashboard for the Tech Track of Rimal X</h3>
+<h3 align="center">رمال تك | <a href="https://rimaltech-x.com">rimaltech-x.com</a></h3>
 
 <p align="center">
   <img src="screenshots/home.png" width="100%" alt="Rimal Tech website home page" />
@@ -142,13 +142,6 @@ A simple form for general questions, partnership requests and technical support.
 
 <p align="center">
   <img src="screenshots/contact.png" width="100%" alt="Contact Us page" />
-</p>
-
-### 7. On the Phone
-The whole website is designed for phones too, with a compact top bar and menu, so visitors can browse, register and show their tickets right from their phone.
-
-<p align="center">
-  <img src="screenshots/mobile.png" width="320" alt="Rimal Tech website on a phone" />
 </p>
 
 ---
