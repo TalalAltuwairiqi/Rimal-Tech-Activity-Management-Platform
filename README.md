@@ -3,7 +3,7 @@
 <h3 align="center">رمال تك | <a href="https://rimaltech-x.com">rimaltech-x.com</a></h3>
 
 <p align="center">
-  <img src="screenshots/home.png" width="100%" alt="Rimal Tech website home page" />
+  <img src="screenshots/home.png" width="100%" alt="Rimal Tech platform home page" />
 </p>
 
 <p align="center">
@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <a href="https://rimaltech-x.com"><img src="https://img.shields.io/badge/Visit%20the%20Website-rimaltech--x.com-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the website: rimaltech-x.com" /></a>
+  <a href="https://rimaltech-x.com"><img src="https://img.shields.io/badge/Visit%20the%20Platform-rimaltech--x.com-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit the platform: rimaltech-x.com" /></a>
 </p>
 
-> **About this repository:** the source code of Rimal Tech is private. This repository is a showcase only: it explains what the project is, what it does, and the tools and technologies used to build it, with screenshots of the website.
+> **About this repository:** the source code of Rimal Tech is private. This repository is a showcase only: it explains what the project is, what it does, and the tools and technologies used to build it, with screenshots of the platform.
 
 ---
 
@@ -27,17 +27,17 @@
 
 **Rimal Tech (رمال تك)** is the technology track of **Rimal X**, a business incubator and accelerator. Its goal is to turn tech ideas into real experiences, projects and initiatives, and to give people interested in technology a place to learn, experiment and build.
 
-I designed and built the platform that runs it, end to end: a **public website** where visitors discover activities, register and receive their tickets, and a **team dashboard** where the Rimal Tech team manages activities, registrations and check-in on the day of the event.
+I designed and built it end to end: a **public platform** where visitors discover activities, register and receive their tickets, and a **team dashboard** where the Rimal Tech team manages activities, registrations and check-in on the day of the event.
 
-The website is **Arabic first (right-to-left)**, with a full **English (left-to-right)** version.
+The platform is **Arabic first (right-to-left)**, with a full **English (left-to-right)** version.
 
-**Live website:** [rimaltech-x.com](https://rimaltech-x.com)
+**Live platform:** [rimaltech-x.com](https://rimaltech-x.com)
 
 ---
 
 ## Key Features
 
-### Public Website
+### Public Platform
 - Browse activities: events, training camps and **Rimal Inspires** (أمسيات رمال) gatherings
 - Activity pages with details, dates, capacity and images
 - Registration for free and paid activities, with online payment while registering
@@ -52,7 +52,7 @@ The website is **Arabic first (right-to-left)**, with a full **English (left-to-
 - **Registrations:** search, filter, view details and export to CSV
 - **QR scanner** for check-in at the door, using the phone or laptop camera
 - **Team management** with roles (Administrator, Organizer, Scanner) and email invitations
-- **Audit log** of important actions, and site settings
+- **Audit log** of important actions, and platform settings
 
 ### Platform
 - Seat capacity and duplicate registrations protected, even when many people register at the same time
@@ -82,8 +82,8 @@ The website is **Arabic first (right-to-left)**, with a full **English (left-to-
 ## How It Is Built
 
 - **Feature-based backend:** each feature (activities, registrations, tickets, check-in, payments, team, and more) lives in its own area, so the system stays easy to maintain and extend.
-- **One deployment:** the API also serves the website on the same domain, so the whole platform runs as one app.
-- **Contract first:** the website and the API agree on a documented API contract, which made it possible to build both sides in parallel.
+- **One deployment:** the API also serves the public pages on the same domain, so the whole platform runs as one app.
+- **Contract first:** the public platform and the API agree on a documented API contract, which made it possible to build both sides in parallel.
 - **Documented decisions:** more than 20 architecture decision records explain *why* each important choice was made.
 
 ---
@@ -100,17 +100,17 @@ The website is **Arabic first (right-to-left)**, with a full **English (left-to-
 
 ## Screenshots
 
-A short tour of the live website at [rimaltech-x.com](https://rimaltech-x.com).
+A short tour of the live platform at [rimaltech-x.com](https://rimaltech-x.com).
 
 ### 1. Home Page: Who We Are
-The first page a visitor sees. It introduces Rimal Tech and its message, *"We activate ideas and create impact"*, explains the journey **from idea to impact** (ideas, initiatives, impact), what the team focuses on, and its vision, mission and values. The side menu leads to every part of the site, with Google sign-in and the language switch always one click away.
+The first page a visitor sees. It introduces Rimal Tech and its message, *"We activate ideas and create impact"*, explains the journey **from idea to impact** (ideas, initiatives, impact), what the team focuses on, and its vision, mission and values. The side menu leads to every part of the platform, with Google sign-in and the language switch always one click away.
 
 <p align="center">
   <img src="screenshots/home-full.png" width="100%" alt="Rimal Tech home page, full view" />
 </p>
 
 ### 2. Full English Version
-Every page is available in English. One click switches the whole site, and the layout flips from right-to-left to left-to-right, so it feels natural in both languages.
+Every page is available in English. One click switches the whole platform, and the layout flips from right-to-left to left-to-right, so it feels natural in both languages.
 
 <p align="center">
   <img src="screenshots/home-english.png" width="100%" alt="Rimal Tech home page in English" />
